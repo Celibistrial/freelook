@@ -1,25 +1,16 @@
-<table align="center">
-  <tr>
-    <td align="center" width="300">
-      <h2 align="center">Modrinth</h2>
-      <img src="https://img.shields.io/modrinth/dt/freelook" />
-    </td>
-    <td align="center" width="300">
-      <h2 align="center">CurseForge</h2>
-      <img src="https://img.shields.io/curseforge/dt/498017" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://modrinth.com/mod/freelook"><img alt="Modrinth downloads" src="https://img.shields.io/modrinth/dt/freelook?logo=modrinth&label=Modrinth&color=00AF5C" /></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/freelook-fabric"><img alt="CurseForge downloads" src="https://img.shields.io/curseforge/dt/498017?logo=curseforge&label=CurseForge&color=F16436" /></a>
+</p>
 
 # Freelook
 
-**A Minecraft mod which allows the user to turn your head without changing the direction in which you are moving. Much
-like you can on Lunar or Badlion client, hold/press the keybind and look around while staying in whichever direction you
-are moving. The view will return when you let go of the key.**
+**A Minecraft mod that lets you turn your head without changing the direction you're moving in. Much like on Lunar or
+Badlion client, hold/press the keybind and look around while you keep moving the same way. The view returns when you
+let go of the key.**
 
-**You can also set a limit for how wide you want to be able to rotate your camera, and even set alternate keybinds for
-each
-camera perspective individually!**
+**You can also set a limit for how far you can rotate your camera, and even set alternate keybinds for each camera
+perspective individually!**
 
 ### Classic Freelooking in 3rd person
 
@@ -37,7 +28,8 @@ purposes. See `building from source` to compile the mod.**
 
 ### Prerequisites
 
-Any Java IDE of your choice (preferably IntelliJ IDEA)
+- JDK 25
+- Any Java IDE of your choice (preferably IntelliJ IDEA)
 
 
 ### Setup
